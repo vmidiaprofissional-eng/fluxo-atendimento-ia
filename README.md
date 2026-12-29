@@ -1,6 +1,6 @@
 # Atendimento com IA no WhatsApp
 
-Fluxo para n8n: a mensagem chega, o contato vai para o seu CRM e a IA responde fora do horário comercial.
+Fluxo para n8n: a mensagem chega, o contato vai para o seu CRM e a IA responde fora do horário comercial. De manhã, o time recebe um relatório por e-mail com quem chamou, o que procura, orçamento e urgência.
 
 | Arquivo | O que é |
 |---|---|
